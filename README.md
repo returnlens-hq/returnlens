@@ -1,4 +1,7 @@
-# ReturnLens — Shopify Serial Returner, Broken-Size & Hidden Return Loss Detector
+# ReturnLens — Reverse-Logistics & Net Margin Intelligence for Shopify
+
+**Live App (Free, Zero-Upload):** https://returnlens-8cd5.vercel.app  
+**Repository:** https://github.com/returnlens-hq/returnlens
 
 > **100% Free & Browser-Local.** Your Shopify `Orders CSV` is parsed strictly inside your browser — zero server uploads, zero store permissions, zero tracking.
 
